@@ -24,12 +24,3 @@ Each **edge** represents a connection between two themes based on their shared L
 The project uses the Rebrickable LEGO dataset, which contains information about LEGO sets, themes, individual pieces, quantities and release years.
 
 https://rebrickable.com/downloads/
-
-## Technologies
-
-- Python
-- Pandas
-- NetworkX
-- Plotly
-- Dash
-- Dash Cytoscape
